@@ -1,6 +1,6 @@
 # SQDToolz Documentation:
 
-SQDToolz is an instrument control and data processing software stack written in python and JSON, used and developed at Superconducting Quantum Devices Lab, The University of Queensland. It was inspired and designed from the lessons learned through fixing bugs of the now defunct UQTools. The key points in the design of this stack are:
+SQDToolz is an instrument control and data processing software stack written in python and JSON, used and developed at Superconducting Quantum Devices Lab, The University of Queensland. It is inspired and designed from the lessons learned through fixing bugs of the now defunct UQTools. The key points in the design of this stack are:
 
 * **Less external library dependency** \- less things to fix and maintain.
 * **Device abstraction** - Control scripts should not be directly affected by hardware changes or bug fixes.
