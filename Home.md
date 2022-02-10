@@ -13,4 +13,4 @@ SQDToolz is an instrument control and data processing software stack written in 
 * **[User Documentation](https://github.com/sqdlab/sqdtoolz/blob/main/docs/User/Readme.md)**.  
 
 > For those who want to understand the inner working, design choices and drive development and compatibility please use:   
-* **[Developer documentation](https://github.com/sqdlab/sqdtoolz/wiki/Developer-Documentation)**.
+* **[Developer documentation](https://github.com/sqdlab/sqdtoolz/blob/main/docs/Developer/Readme.md)**.
